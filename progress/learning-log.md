@@ -164,3 +164,19 @@
 - Recalculate time and space complexity, including slicing and concatenation costs.
 - Practice Preorder and Postorder Traversal, Minimum Depth of Binary Tree, and Balanced Binary Tree.
 - Re-solve 0001 and 0009 independently.
+
+## 2026-12-21 - 2026-12-22
+
+### Learning Activities
+
+- Recalled the solutions to the Easy problems, 0001 to 0108, without reviewing the notebooks.
+- Continued studying Medium problems 0002, 0003, and 0102, but still had difficulty solving them independently.
+- Read about learners who struggled before succeeding, such as Barbara Oakley. Difficulty does not mean a lack of ability to learn; it means building mental models, restructuring how to learn, and adapting to improve learning skills.
+
+## 2026-12-22
+
+### Learning Activities
+
+- Solved 0005 Longest Palindromic Substring using Expand Around Center, but still had difficulty solving it independently.
+- Understood the manual process: pick each center (one character for odd lengths, two characters for even lengths), then expand left and right while the characters match.
+- Could not translate that process into code without AI help.
