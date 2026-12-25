@@ -180,3 +180,19 @@
 - Solved 0005 Longest Palindromic Substring using Expand Around Center, but still had difficulty solving it independently.
 - Understood the manual process: pick each center (one character for odd lengths, two characters for even lengths), then expand left and right while the characters match.
 - Could not translate that process into code without AI help.
+
+## 2026-12-23
+
+### Learning Activities
+
+- Solved 0006 Zigzag Conversion using a single pointer and a direction variable to track the current row and movement direction without using 2D arrays.
+- Understood the manual process: write characters in a zigzag pattern, then read row by row.
+- Still in the process of learning: combining memorization with building the mental model, because I had never solved this problem before and did not know how to initialize the solution.
+
+## 2026-12-24
+
+### Learning Activities
+
+- Solved 0007 Reverse Integer using a single pointer, checking whether the next digit could cause overflow before adding it to the result.
+- Understood the manual process: reverse the digits of the integer, then check for overflow and return 0 if it occurs.
+- This solution is similar to 0009 Palindrome Number but adds overflow checks, an approach I can apply to other problems that involve reversing numbers.
